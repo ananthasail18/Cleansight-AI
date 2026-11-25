@@ -1,0 +1,29 @@
+# Python caches and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments & secrets
+.venv/
+venv/
+.env
+.env.*
+
+# Model weights & raw dataset videos (keep .gitkeep placeholders)
+*.pt
+*.onnx
+*.engine
+datasets/raw/*
+!datasets/raw/.gitkeep
+datasets/processed/*
+!datasets/processed/.gitkeep
+
+# OS / IDE clutter
+.DS_Store
+Thumbs.db
