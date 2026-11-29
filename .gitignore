@@ -37,3 +37,4 @@ outputs/reports/*
 # OS / IDE clutter
 .DS_Store
 Thumbs.db
+external_friend_work/

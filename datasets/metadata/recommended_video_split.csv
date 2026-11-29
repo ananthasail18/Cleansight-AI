@@ -1,0 +1,401 @@
+video_id,video_relpath,is_positive,event_type,timestamp_onset_sec,official_split,recommended_split
+vid0001.mp4,videos/vid0001.mp4,True,static dumping,4,unspecified,train
+vid0002.mp4,videos/vid0002.mp4,False,normal,-1,unspecified,train
+vid0003.mp4,videos/vid0003.mp4,True,static dumping,18,unspecified,train
+vid0004.mp4,videos/vid0004.mp4,True,dynamic dumping,15,unspecified,train
+vid0006.mp4,videos/vid0006.mp4,False,normal,-1,unspecified,val
+vid0007.mp4,videos/vid0007.mp4,False,normal,-1,unspecified,train
+vid0008.mp4,videos/vid0008.mp4,True,dynamic dumping,16,unspecified,val
+vid0009.mp4,videos/vid0009.mp4,False,normal,-1,unspecified,train
+vid0010.mp4,videos/vid0010.mp4,True,dynamic dumping,4,unspecified,test
+vid0011.mp4,videos/vid0011.mp4,False,normal,-1,unspecified,train
+vid0013.mp4,videos/vid0013.mp4,False,normal,-1,unspecified,train
+vid0014.mp4,videos/vid0014.mp4,True,dynamic dumping,8,unspecified,train
+vid0015.mp4,videos/vid0015.mp4,False,normal,-1,unspecified,train
+vid0016.mp4,videos/vid0016.mp4,True,static dumping,6,unspecified,train
+vid0017.mp4,videos/vid0017.mp4,True,static dumping,3,unspecified,test
+vid0019.mp4,videos/vid0019.mp4,True,static dumping,10,unspecified,train
+vid0020.mp4,videos/vid0020.mp4,True,dynamic dumping,2,unspecified,train
+vid0022.mp4,videos/vid0022.mp4,True,static dumping,6,unspecified,val
+vid0024.mp4,videos/vid0024.mp4,False,normal,-1,unspecified,test
+vid0025.mp4,videos/vid0025.mp4,True,dynamic dumping,3,unspecified,train
+vid0026.mp4,videos/vid0026.mp4,True,static dumping,11,unspecified,train
+vid0027.mp4,videos/vid0027.mp4,False,normal,-1,unspecified,test
+vid0028.mp4,videos/vid0028.mp4,False,normal,-1,unspecified,train
+vid0029.mp4,videos/vid0029.mp4,False,normal,-1,unspecified,train
+vid0030.mp4,videos/vid0030.mp4,False,normal,-1,unspecified,train
+vid0031.mp4,videos/vid0031.mp4,True,dynamic dumping,6,unspecified,train
+vid0032.mp4,videos/vid0032.mp4,True,static dumping,8,unspecified,test
+vid0033.mp4,videos/vid0033.mp4,True,static dumping,8,unspecified,train
+vid0034.mp4,videos/vid0034.mp4,True,static dumping,7,unspecified,train
+vid0035.mp4,videos/vid0035.mp4,False,normal,-1,unspecified,train
+vid0036.mp4,videos/vid0036.mp4,False,normal,-1,unspecified,val
+vid0037.mp4,videos/vid0037.mp4,False,normal,-1,unspecified,val
+vid0039.mp4,videos/vid0039.mp4,True,static dumping,9,unspecified,train
+vid0041.mp4,videos/vid0041.mp4,False,normal,-1,unspecified,train
+vid0042.mp4,videos/vid0042.mp4,False,normal,-1,unspecified,train
+vid0045.mp4,videos/vid0045.mp4,True,static dumping,16,unspecified,train
+vid0046.mp4,videos/vid0046.mp4,False,normal,-1,unspecified,test
+vid0047.mp4,videos/vid0047.mp4,True,static dumping,28,unspecified,train
+vid0048.mp4,videos/vid0048.mp4,False,normal,-1,unspecified,train
+vid0051.mp4,videos/vid0051.mp4,True,dynamic dumping,2,unspecified,train
+vid0053.mp4,videos/vid0053.mp4,False,normal,-1,unspecified,train
+vid0054.mp4,videos/vid0054.mp4,True,static dumping,7,unspecified,train
+vid0055.mp4,videos/vid0055.mp4,False,normal,-1,unspecified,val
+vid0056.mp4,videos/vid0056.mp4,True,dynamic dumping,4,unspecified,train
+vid0057.mp4,videos/vid0057.mp4,False,normal,-1,unspecified,val
+vid0058.mp4,videos/vid0058.mp4,True,static dumping,11,unspecified,train
+vid0059.mp4,videos/vid0059.mp4,False,normal,-1,unspecified,train
+vid0060.mp4,videos/vid0060.mp4,False,normal,-1,unspecified,train
+vid0061.mp4,videos/vid0061.mp4,True,static dumping,2,unspecified,train
+vid0062.mp4,videos/vid0062.mp4,True,dynamic dumping,1,unspecified,train
+vid0064.mp4,videos/vid0064.mp4,False,normal,-1,unspecified,train
+vid0065.mp4,videos/vid0065.mp4,False,normal,-1,unspecified,train
+vid0066.mp4,videos/vid0066.mp4,True,static dumping,7,unspecified,val
+vid0068.mp4,videos/vid0068.mp4,False,normal,-1,unspecified,train
+vid0070.mp4,videos/vid0070.mp4,True,static dumping,3,unspecified,train
+vid0071.mp4,videos/vid0071.mp4,True,dynamic dumping,2,unspecified,test
+vid0072.mp4,videos/vid0072.mp4,False,normal,-1,unspecified,train
+vid0073.mp4,videos/vid0073.mp4,False,normal,-1,unspecified,train
+vid0074.mp4,videos/vid0074.mp4,False,normal,-1,unspecified,train
+vid0076.mp4,videos/vid0076.mp4,True,static dumping,34,unspecified,test
+vid0077.mp4,videos/vid0077.mp4,False,normal,-1,unspecified,train
+vid0078.mp4,videos/vid0078.mp4,True,static dumping,4,unspecified,train
+vid0079.mp4,videos/vid0079.mp4,True,dynamic dumping,7,unspecified,train
+vid0080.mp4,videos/vid0080.mp4,False,normal,-1,unspecified,train
+vid0081.mp4,videos/vid0081.mp4,True,dynamic dumping,6,unspecified,train
+vid0082.mp4,videos/vid0082.mp4,True,dynamic dumping,4,unspecified,train
+vid0083.mp4,videos/vid0083.mp4,False,normal,-1,unspecified,train
+vid0087.mp4,videos/vid0087.mp4,True,dynamic dumping,1,unspecified,train
+vid0089.mp4,videos/vid0089.mp4,False,normal,-1,unspecified,train
+vid0090.mp4,videos/vid0090.mp4,False,normal,-1,unspecified,val
+vid0091.mp4,videos/vid0091.mp4,True,dynamic dumping,16,unspecified,val
+vid0092.mp4,videos/vid0092.mp4,True,static dumping,6,unspecified,val
+vid0093.mp4,videos/vid0093.mp4,True,dynamic dumping,7,unspecified,test
+vid0095.mp4,videos/vid0095.mp4,True,dynamic dumping,4,unspecified,train
+vid0096.mp4,videos/vid0096.mp4,True,static dumping,5,unspecified,test
+vid0097.mp4,videos/vid0097.mp4,True,static dumping,12,unspecified,train
+vid0098.mp4,videos/vid0098.mp4,False,normal,-1,unspecified,train
+vid0099.mp4,videos/vid0099.mp4,False,normal,-1,unspecified,train
+vid0100.mp4,videos/vid0100.mp4,False,normal,-1,unspecified,val
+vid0102.mp4,videos/vid0102.mp4,False,normal,-1,unspecified,train
+vid0103.mp4,videos/vid0103.mp4,True,dynamic dumping,10,unspecified,test
+vid0104.mp4,videos/vid0104.mp4,True,dynamic dumping,8,unspecified,test
+vid0105.mp4,videos/vid0105.mp4,False,normal,-1,unspecified,train
+vid0106.mp4,videos/vid0106.mp4,False,normal,-1,unspecified,train
+vid0107.mp4,videos/vid0107.mp4,True,dynamic dumping,3,unspecified,train
+vid0108.mp4,videos/vid0108.mp4,False,normal,-1,unspecified,train
+vid0109.mp4,videos/vid0109.mp4,True,static dumping,10,unspecified,val
+vid0110.mp4,videos/vid0110.mp4,True,static dumping,6,unspecified,train
+vid0111.mp4,videos/vid0111.mp4,True,static dumping,5,unspecified,train
+vid0113.mp4,videos/vid0113.mp4,True,dynamic dumping,6,unspecified,train
+vid0116.mp4,videos/vid0116.mp4,False,normal,-1,unspecified,train
+vid0118.mp4,videos/vid0118.mp4,False,normal,-1,unspecified,train
+vid0119.mp4,videos/vid0119.mp4,False,normal,-1,unspecified,train
+vid0120.mp4,videos/vid0120.mp4,False,normal,-1,unspecified,train
+vid0122.mp4,videos/vid0122.mp4,False,normal,-1,unspecified,train
+vid0123.mp4,videos/vid0123.mp4,False,normal,-1,unspecified,train
+vid0125.mp4,videos/vid0125.mp4,True,static dumping,7,unspecified,test
+vid0126.mp4,videos/vid0126.mp4,True,dynamic dumping,13,unspecified,train
+vid0128.mp4,videos/vid0128.mp4,True,static dumping,7,unspecified,val
+vid0129.mp4,videos/vid0129.mp4,True,static dumping,7,unspecified,train
+vid0130.mp4,videos/vid0130.mp4,False,normal,-1,unspecified,test
+vid0131.mp4,videos/vid0131.mp4,False,normal,-1,unspecified,val
+vid0132.mp4,videos/vid0132.mp4,True,static dumping,12,unspecified,test
+vid0133.mp4,videos/vid0133.mp4,True,static dumping,5,unspecified,train
+vid0135.mp4,videos/vid0135.mp4,False,normal,-1,unspecified,val
+vid0136.mp4,videos/vid0136.mp4,True,dynamic dumping,10,unspecified,test
+vid0137.mp4,videos/vid0137.mp4,False,normal,-1,unspecified,train
+vid0138.mp4,videos/vid0138.mp4,False,normal,-1,unspecified,test
+vid0139.mp4,videos/vid0139.mp4,True,static dumping,9,unspecified,train
+vid0140.mp4,videos/vid0140.mp4,True,dynamic dumping,8,unspecified,train
+vid0142.mp4,videos/vid0142.mp4,True,dynamic dumping,5,unspecified,train
+vid0144.mp4,videos/vid0144.mp4,True,dynamic dumping,19,unspecified,train
+vid0145.mp4,videos/vid0145.mp4,False,normal,-1,unspecified,train
+vid0146.mp4,videos/vid0146.mp4,True,static dumping,31,unspecified,train
+vid0147.mp4,videos/vid0147.mp4,True,static dumping,13,unspecified,train
+vid0148.mp4,videos/vid0148.mp4,True,dynamic dumping,10,unspecified,train
+vid0149.mp4,videos/vid0149.mp4,False,normal,-1,unspecified,test
+vid0150.mp4,videos/vid0150.mp4,True,static dumping,5,unspecified,test
+vid0151.mp4,videos/vid0151.mp4,True,static dumping,18,unspecified,train
+vid0152.mp4,videos/vid0152.mp4,True,static dumping,5,unspecified,val
+vid0156.mp4,videos/vid0156.mp4,True,dynamic dumping,4,unspecified,train
+vid0157.mp4,videos/vid0157.mp4,True,dynamic dumping,7,unspecified,train
+vid0158.mp4,videos/vid0158.mp4,False,normal,-1,unspecified,train
+vid0159.mp4,videos/vid0159.mp4,False,normal,-1,unspecified,train
+vid0160.mp4,videos/vid0160.mp4,False,normal,-1,unspecified,test
+vid0161.mp4,videos/vid0161.mp4,True,dynamic dumping,2,unspecified,train
+vid0162.mp4,videos/vid0162.mp4,False,normal,-1,unspecified,test
+vid0164.mp4,videos/vid0164.mp4,True,dynamic dumping,14,unspecified,val
+vid0165.mp4,videos/vid0165.mp4,True,dynamic dumping,1,unspecified,train
+vid0168.mp4,videos/vid0168.mp4,False,normal,-1,unspecified,val
+vid0169.mp4,videos/vid0169.mp4,False,normal,-1,unspecified,train
+vid0170.mp4,videos/vid0170.mp4,True,dynamic dumping,6,unspecified,train
+vid0172.mp4,videos/vid0172.mp4,False,normal,-1,unspecified,train
+vid0174.mp4,videos/vid0174.mp4,False,normal,-1,unspecified,train
+vid0175.mp4,videos/vid0175.mp4,True,static dumping,7,unspecified,val
+vid0176.mp4,videos/vid0176.mp4,False,normal,-1,unspecified,val
+vid0177.mp4,videos/vid0177.mp4,True,dynamic dumping,7,unspecified,train
+vid0178.mp4,videos/vid0178.mp4,True,dynamic dumping,8,unspecified,val
+vid0179.mp4,videos/vid0179.mp4,True,static dumping,21,unspecified,train
+vid0181.mp4,videos/vid0181.mp4,True,dynamic dumping,24,unspecified,train
+vid0182.mp4,videos/vid0182.mp4,False,normal,-1,unspecified,train
+vid0183.mp4,videos/vid0183.mp4,True,static dumping,6,unspecified,train
+vid0184.mp4,videos/vid0184.mp4,False,normal,-1,unspecified,train
+vid0185.mp4,videos/vid0185.mp4,True,static dumping,12,unspecified,train
+vid0186.mp4,videos/vid0186.mp4,False,normal,-1,unspecified,train
+vid0187.mp4,videos/vid0187.mp4,True,static dumping,9,unspecified,train
+vid0188.mp4,videos/vid0188.mp4,False,normal,-1,unspecified,train
+vid0190.mp4,videos/vid0190.mp4,False,normal,-1,unspecified,train
+vid0191.mp4,videos/vid0191.mp4,False,normal,-1,unspecified,train
+vid0193.mp4,videos/vid0193.mp4,False,normal,-1,unspecified,train
+vid0194.mp4,videos/vid0194.mp4,False,normal,-1,unspecified,test
+vid0195.mp4,videos/vid0195.mp4,True,static dumping,9,unspecified,train
+vid0196.mp4,videos/vid0196.mp4,True,dynamic dumping,14,unspecified,val
+vid0198.mp4,videos/vid0198.mp4,True,dynamic dumping,8,unspecified,train
+vid0200.mp4,videos/vid0200.mp4,True,dynamic dumping,5,unspecified,train
+vid0201.mp4,videos/vid0201.mp4,True,dynamic dumping,4,unspecified,train
+vid0202.mp4,videos/vid0202.mp4,True,dynamic dumping,3,unspecified,train
+vid0203.mp4,videos/vid0203.mp4,False,normal,-1,unspecified,val
+vid0205.mp4,videos/vid0205.mp4,False,normal,-1,unspecified,train
+vid0206.mp4,videos/vid0206.mp4,False,normal,-1,unspecified,test
+vid0207.mp4,videos/vid0207.mp4,True,static dumping,5,unspecified,val
+vid0209.mp4,videos/vid0209.mp4,False,normal,-1,unspecified,train
+vid0210.mp4,videos/vid0210.mp4,False,normal,-1,unspecified,train
+vid0212.mp4,videos/vid0212.mp4,True,static dumping,7,unspecified,train
+vid0214.mp4,videos/vid0214.mp4,False,normal,-1,unspecified,train
+vid0217.mp4,videos/vid0217.mp4,True,dynamic dumping,5,unspecified,train
+vid0218.mp4,videos/vid0218.mp4,False,normal,-1,unspecified,train
+vid0220.mp4,videos/vid0220.mp4,True,dynamic dumping,8,unspecified,val
+vid0221.mp4,videos/vid0221.mp4,False,normal,-1,unspecified,train
+vid0222.mp4,videos/vid0222.mp4,False,normal,-1,unspecified,val
+vid0223.mp4,videos/vid0223.mp4,False,normal,-1,unspecified,train
+vid0225.mp4,videos/vid0225.mp4,False,normal,-1,unspecified,train
+vid0226.mp4,videos/vid0226.mp4,False,normal,-1,unspecified,test
+vid0229.mp4,videos/vid0229.mp4,False,normal,-1,unspecified,train
+vid0230.mp4,videos/vid0230.mp4,False,normal,-1,unspecified,train
+vid0231.mp4,videos/vid0231.mp4,False,normal,-1,unspecified,train
+vid0232.mp4,videos/vid0232.mp4,True,static dumping,15,unspecified,test
+vid0233.mp4,videos/vid0233.mp4,True,static dumping,10,unspecified,train
+vid0234.mp4,videos/vid0234.mp4,True,dynamic dumping,1,unspecified,train
+vid0235.mp4,videos/vid0235.mp4,False,normal,-1,unspecified,test
+vid0237.mp4,videos/vid0237.mp4,True,dynamic dumping,4,unspecified,train
+vid0238.mp4,videos/vid0238.mp4,True,static dumping,28,unspecified,test
+vid0239.mp4,videos/vid0239.mp4,True,static dumping,1,unspecified,test
+vid0240.mp4,videos/vid0240.mp4,True,static dumping,8,unspecified,train
+vid0241.mp4,videos/vid0241.mp4,True,static dumping,26,unspecified,val
+vid0242.mp4,videos/vid0242.mp4,True,static dumping,35,unspecified,train
+vid0243.mp4,videos/vid0243.mp4,True,static dumping,7,unspecified,test
+vid0245.mp4,videos/vid0245.mp4,False,normal,-1,unspecified,test
+vid0246.mp4,videos/vid0246.mp4,True,dynamic dumping,4,unspecified,train
+vid0247.mp4,videos/vid0247.mp4,False,normal,-1,unspecified,test
+vid0248.mp4,videos/vid0248.mp4,True,static dumping,8,unspecified,test
+vid0250.mp4,videos/vid0250.mp4,True,static dumping,8,unspecified,train
+vid0252.mp4,videos/vid0252.mp4,False,normal,-1,unspecified,train
+vid0254.mp4,videos/vid0254.mp4,False,normal,-1,unspecified,test
+vid0255.mp4,videos/vid0255.mp4,False,normal,-1,unspecified,test
+vid0257.mp4,videos/vid0257.mp4,False,normal,-1,unspecified,train
+vid0259.mp4,videos/vid0259.mp4,True,dynamic dumping,2,unspecified,train
+vid0260.mp4,videos/vid0260.mp4,False,normal,-1,unspecified,train
+vid0261.mp4,videos/vid0261.mp4,False,normal,-1,unspecified,train
+vid0262.mp4,videos/vid0262.mp4,True,static dumping,73,unspecified,train
+vid0263.mp4,videos/vid0263.mp4,True,dynamic dumping,1,unspecified,train
+vid0264.mp4,videos/vid0264.mp4,False,normal,-1,unspecified,train
+vid0265.mp4,videos/vid0265.mp4,False,normal,-1,unspecified,train
+vid0267.mp4,videos/vid0267.mp4,False,normal,-1,unspecified,train
+vid0268.mp4,videos/vid0268.mp4,True,dynamic dumping,5,unspecified,train
+vid0271.mp4,videos/vid0271.mp4,True,static dumping,12,unspecified,train
+vid0272.mp4,videos/vid0272.mp4,True,static dumping,7,unspecified,train
+vid0273.mp4,videos/vid0273.mp4,True,dynamic dumping,44,unspecified,train
+vid0274.mp4,videos/vid0274.mp4,True,static dumping,4,unspecified,train
+vid0275.mp4,videos/vid0275.mp4,False,normal,-1,unspecified,test
+vid0276.mp4,videos/vid0276.mp4,True,static dumping,7,unspecified,train
+vid0277.mp4,videos/vid0277.mp4,True,static dumping,29,unspecified,test
+vid0279.mp4,videos/vid0279.mp4,False,normal,-1,unspecified,train
+vid0280.mp4,videos/vid0280.mp4,True,dynamic dumping,1,unspecified,train
+vid0281.mp4,videos/vid0281.mp4,False,normal,-1,unspecified,train
+vid0282.mp4,videos/vid0282.mp4,False,normal,-1,unspecified,val
+vid0284.mp4,videos/vid0284.mp4,False,normal,-1,unspecified,val
+vid0285.mp4,videos/vid0285.mp4,False,normal,-1,unspecified,train
+vid0286.mp4,videos/vid0286.mp4,True,dynamic dumping,20,unspecified,test
+vid0287.mp4,videos/vid0287.mp4,True,dynamic dumping,21,unspecified,train
+vid0288.mp4,videos/vid0288.mp4,True,dynamic dumping,1,unspecified,test
+vid0289.mp4,videos/vid0289.mp4,False,normal,-1,unspecified,train
+vid0290.mp4,videos/vid0290.mp4,True,static dumping,4,unspecified,train
+vid0291.mp4,videos/vid0291.mp4,False,normal,-1,unspecified,val
+vid0292.mp4,videos/vid0292.mp4,True,static dumping,3,unspecified,train
+vid0293.mp4,videos/vid0293.mp4,False,normal,-1,unspecified,test
+vid0294.mp4,videos/vid0294.mp4,True,dynamic dumping,8,unspecified,test
+vid0295.mp4,videos/vid0295.mp4,False,normal,-1,unspecified,train
+vid0298.mp4,videos/vid0298.mp4,False,normal,-1,unspecified,train
+vid0299.mp4,videos/vid0299.mp4,True,dynamic dumping,3,unspecified,train
+vid0300.mp4,videos/vid0300.mp4,False,normal,-1,unspecified,val
+vid0301.mp4,videos/vid0301.mp4,False,normal,-1,unspecified,train
+vid0302.mp4,videos/vid0302.mp4,True,static dumping,13,unspecified,val
+vid0303.mp4,videos/vid0303.mp4,False,normal,-1,unspecified,train
+vid0304.mp4,videos/vid0304.mp4,False,normal,-1,unspecified,train
+vid0305.mp4,videos/vid0305.mp4,False,normal,-1,unspecified,train
+vid0306.mp4,videos/vid0306.mp4,True,static dumping,7,unspecified,train
+vid0307.mp4,videos/vid0307.mp4,True,dynamic dumping,1,unspecified,train
+vid0309.mp4,videos/vid0309.mp4,False,normal,-1,unspecified,train
+vid0310.mp4,videos/vid0310.mp4,True,dynamic dumping,1,unspecified,test
+vid0311.mp4,videos/vid0311.mp4,True,static dumping,37,unspecified,train
+vid0312.mp4,videos/vid0312.mp4,True,static dumping,18,unspecified,train
+vid0313.mp4,videos/vid0313.mp4,True,static dumping,7,unspecified,train
+vid0314.mp4,videos/vid0314.mp4,True,static dumping,18,unspecified,val
+vid0315.mp4,videos/vid0315.mp4,False,normal,-1,unspecified,val
+vid0316.mp4,videos/vid0316.mp4,True,dynamic dumping,6,unspecified,train
+vid0317.mp4,videos/vid0317.mp4,True,dynamic dumping,9,unspecified,train
+vid0318.mp4,videos/vid0318.mp4,True,static dumping,8,unspecified,train
+vid0319.mp4,videos/vid0319.mp4,True,static dumping,7,unspecified,train
+vid0320.mp4,videos/vid0320.mp4,False,normal,-1,unspecified,train
+vid0321.mp4,videos/vid0321.mp4,False,normal,-1,unspecified,train
+vid0322.mp4,videos/vid0322.mp4,True,static dumping,10,unspecified,train
+vid0323.mp4,videos/vid0323.mp4,True,static dumping,4,unspecified,train
+vid0324.mp4,videos/vid0324.mp4,False,normal,-1,unspecified,train
+vid0325.mp4,videos/vid0325.mp4,True,dynamic dumping,1,unspecified,train
+vid0326.mp4,videos/vid0326.mp4,True,dynamic dumping,1,unspecified,train
+vid0327.mp4,videos/vid0327.mp4,False,normal,-1,unspecified,train
+vid0329.mp4,videos/vid0329.mp4,False,normal,-1,unspecified,val
+vid0330.mp4,videos/vid0330.mp4,True,static dumping,7,unspecified,train
+vid0331.mp4,videos/vid0331.mp4,False,normal,-1,unspecified,train
+vid0333.mp4,videos/vid0333.mp4,False,normal,-1,unspecified,train
+vid0334.mp4,videos/vid0334.mp4,True,dynamic dumping,21,unspecified,train
+vid0335.mp4,videos/vid0335.mp4,False,normal,-1,unspecified,train
+vid0336.mp4,videos/vid0336.mp4,True,static dumping,20,unspecified,train
+vid0337.mp4,videos/vid0337.mp4,True,dynamic dumping,3,unspecified,train
+vid0338.mp4,videos/vid0338.mp4,False,normal,-1,unspecified,train
+vid0339.mp4,videos/vid0339.mp4,False,normal,-1,unspecified,train
+vid0340.mp4,videos/vid0340.mp4,True,static dumping,14,unspecified,val
+vid0342.mp4,videos/vid0342.mp4,False,normal,-1,unspecified,train
+vid0343.mp4,videos/vid0343.mp4,False,normal,-1,unspecified,train
+vid0344.mp4,videos/vid0344.mp4,True,dynamic dumping,8,unspecified,train
+vid0345.mp4,videos/vid0345.mp4,False,normal,-1,unspecified,val
+vid0346.mp4,videos/vid0346.mp4,False,normal,-1,unspecified,test
+vid0347.mp4,videos/vid0347.mp4,True,dynamic dumping,3,unspecified,val
+vid0348.mp4,videos/vid0348.mp4,False,normal,-1,unspecified,val
+vid0349.mp4,videos/vid0349.mp4,True,static dumping,4,unspecified,train
+vid0350.mp4,videos/vid0350.mp4,False,normal,-1,unspecified,train
+vid0351.mp4,videos/vid0351.mp4,True,static dumping,5,unspecified,train
+vid0352.mp4,videos/vid0352.mp4,False,normal,-1,unspecified,train
+vid0353.mp4,videos/vid0353.mp4,True,dynamic dumping,2,unspecified,val
+vid0354.mp4,videos/vid0354.mp4,True,dynamic dumping,18,unspecified,val
+vid0355.mp4,videos/vid0355.mp4,True,static dumping,12,unspecified,train
+vid0356.mp4,videos/vid0356.mp4,True,dynamic dumping,2,unspecified,val
+vid0357.mp4,videos/vid0357.mp4,False,normal,-1,unspecified,val
+vid0358.mp4,videos/vid0358.mp4,True,static dumping,8,unspecified,train
+vid0360.mp4,videos/vid0360.mp4,True,dynamic dumping,13,unspecified,train
+vid0361.mp4,videos/vid0361.mp4,True,dynamic dumping,2,unspecified,train
+vid0362.mp4,videos/vid0362.mp4,True,static dumping,7,unspecified,train
+vid0363.mp4,videos/vid0363.mp4,True,static dumping,12,unspecified,train
+vid0364.mp4,videos/vid0364.mp4,False,normal,-1,unspecified,train
+vid0365.mp4,videos/vid0365.mp4,True,dynamic dumping,3,unspecified,val
+vid0366.mp4,videos/vid0366.mp4,True,static dumping,7,unspecified,train
+vid0367.mp4,videos/vid0367.mp4,False,normal,-1,unspecified,train
+vid0368.mp4,videos/vid0368.mp4,True,dynamic dumping,6,unspecified,test
+vid0369.mp4,videos/vid0369.mp4,True,dynamic dumping,4,unspecified,val
+vid0370.mp4,videos/vid0370.mp4,False,normal,-1,unspecified,train
+vid0371.mp4,videos/vid0371.mp4,False,normal,-1,unspecified,train
+vid0372.mp4,videos/vid0372.mp4,True,dynamic dumping,17,unspecified,train
+vid0373.mp4,videos/vid0373.mp4,True,static dumping,32,unspecified,train
+vid0374.mp4,videos/vid0374.mp4,True,static dumping,4,unspecified,train
+vid0375.mp4,videos/vid0375.mp4,True,dynamic dumping,12,unspecified,val
+vid0376.mp4,videos/vid0376.mp4,True,dynamic dumping,3,unspecified,train
+vid0377.mp4,videos/vid0377.mp4,False,normal,-1,unspecified,train
+vid0378.mp4,videos/vid0378.mp4,True,static dumping,5,unspecified,test
+vid0379.mp4,videos/vid0379.mp4,False,normal,-1,unspecified,train
+vid0380.mp4,videos/vid0380.mp4,False,normal,-1,unspecified,train
+vid0381.mp4,videos/vid0381.mp4,True,static dumping,24,unspecified,train
+vid0382.mp4,videos/vid0382.mp4,True,dynamic dumping,3,unspecified,train
+vid0383.mp4,videos/vid0383.mp4,True,dynamic dumping,3,unspecified,test
+vid0384.mp4,videos/vid0384.mp4,False,normal,-1,unspecified,train
+vid0385.mp4,videos/vid0385.mp4,False,normal,-1,unspecified,train
+vid0386.mp4,videos/vid0386.mp4,True,static dumping,7,unspecified,val
+vid0387.mp4,videos/vid0387.mp4,False,normal,-1,unspecified,train
+vid0388.mp4,videos/vid0388.mp4,False,normal,-1,unspecified,train
+vid0389.mp4,videos/vid0389.mp4,False,normal,-1,unspecified,train
+vid0391.mp4,videos/vid0391.mp4,False,normal,-1,unspecified,train
+vid0392.mp4,videos/vid0392.mp4,True,dynamic dumping,2,unspecified,train
+vid0393.mp4,videos/vid0393.mp4,False,normal,-1,unspecified,train
+vid0394.mp4,videos/vid0394.mp4,False,normal,-1,unspecified,val
+vid0396.mp4,videos/vid0396.mp4,True,dynamic dumping,2,unspecified,train
+vid0397.mp4,videos/vid0397.mp4,True,dynamic dumping,4,unspecified,train
+vid0399.mp4,videos/vid0399.mp4,False,normal,-1,unspecified,train
+vid0400.mp4,videos/vid0400.mp4,True,dynamic dumping,3,unspecified,val
+vid0401.mp4,videos/vid0401.mp4,False,normal,-1,unspecified,test
+vid0402.mp4,videos/vid0402.mp4,False,normal,-1,unspecified,train
+vid0403.mp4,videos/vid0403.mp4,False,normal,-1,unspecified,train
+vid0404.mp4,videos/vid0404.mp4,False,normal,-1,unspecified,train
+vid0405.mp4,videos/vid0405.mp4,False,normal,-1,unspecified,train
+vid0407.mp4,videos/vid0407.mp4,False,normal,-1,unspecified,train
+vid0408.mp4,videos/vid0408.mp4,False,normal,-1,unspecified,test
+vid0409.mp4,videos/vid0409.mp4,False,normal,-1,unspecified,train
+vid0410.mp4,videos/vid0410.mp4,True,dynamic dumping,1,unspecified,train
+vid0411.mp4,videos/vid0411.mp4,False,normal,-1,unspecified,train
+vid0414.mp4,videos/vid0414.mp4,False,normal,-1,unspecified,test
+vid0415.mp4,videos/vid0415.mp4,True,dynamic dumping,9,unspecified,train
+vid0416.mp4,videos/vid0416.mp4,False,normal,-1,unspecified,train
+vid0418.mp4,videos/vid0418.mp4,True,dynamic dumping,5,unspecified,train
+vid0419.mp4,videos/vid0419.mp4,False,normal,-1,unspecified,train
+vid0421.mp4,videos/vid0421.mp4,True,dynamic dumping,10,unspecified,train
+vid0423.mp4,videos/vid0423.mp4,False,normal,-1,unspecified,train
+vid0425.mp4,videos/vid0425.mp4,False,normal,-1,unspecified,train
+vid0426.mp4,videos/vid0426.mp4,False,normal,-1,unspecified,train
+vid0427.mp4,videos/vid0427.mp4,False,normal,-1,unspecified,train
+vid0428.mp4,videos/vid0428.mp4,False,normal,-1,unspecified,test
+vid0429.mp4,videos/vid0429.mp4,True,dynamic dumping,1,unspecified,train
+vid0430.mp4,videos/vid0430.mp4,True,dynamic dumping,4,unspecified,test
+vid0432.mp4,videos/vid0432.mp4,True,dynamic dumping,5,unspecified,train
+vid0434.mp4,videos/vid0434.mp4,False,normal,-1,unspecified,train
+vid0435.mp4,videos/vid0435.mp4,False,normal,-1,unspecified,train
+vid0436.mp4,videos/vid0436.mp4,False,normal,-1,unspecified,train
+vid0437.mp4,videos/vid0437.mp4,False,normal,-1,unspecified,val
+vid0438.mp4,videos/vid0438.mp4,True,dynamic dumping,0,unspecified,train
+vid0440.mp4,videos/vid0440.mp4,True,static dumping,17,unspecified,train
+vid0441.mp4,videos/vid0441.mp4,False,normal,-1,unspecified,train
+vid0442.mp4,videos/vid0442.mp4,True,dynamic dumping,7,unspecified,train
+vid0443.mp4,videos/vid0443.mp4,True,dynamic dumping,7,unspecified,test
+vid0444.mp4,videos/vid0444.mp4,True,static dumping,3,unspecified,val
+vid0445.mp4,videos/vid0445.mp4,False,normal,-1,unspecified,train
+vid0446.mp4,videos/vid0446.mp4,False,normal,-1,unspecified,train
+vid0447.mp4,videos/vid0447.mp4,True,static dumping,2,unspecified,train
+vid0448.mp4,videos/vid0448.mp4,False,normal,-1,unspecified,test
+vid0449.mp4,videos/vid0449.mp4,False,normal,-1,unspecified,val
+vid0450.mp4,videos/vid0450.mp4,False,normal,-1,unspecified,train
+vid0451.mp4,videos/vid0451.mp4,False,normal,-1,unspecified,val
+vid0452.mp4,videos/vid0452.mp4,True,static dumping,13,unspecified,train
+vid0454.mp4,videos/vid0454.mp4,False,normal,-1,unspecified,test
+vid0456.mp4,videos/vid0456.mp4,False,normal,-1,unspecified,val
+vid0458.mp4,videos/vid0458.mp4,False,normal,-1,unspecified,test
+vid0459.mp4,videos/vid0459.mp4,False,normal,-1,unspecified,train
+vid0460.mp4,videos/vid0460.mp4,False,normal,-1,unspecified,test
+vid0461.mp4,videos/vid0461.mp4,False,normal,-1,unspecified,train
+vid0463.mp4,videos/vid0463.mp4,False,normal,-1,unspecified,test
+vid0464.mp4,videos/vid0464.mp4,False,normal,-1,unspecified,train
+vid0465.mp4,videos/vid0465.mp4,True,static dumping,4,unspecified,test
+vid0467.mp4,videos/vid0467.mp4,False,normal,-1,unspecified,train
+vid0468.mp4,videos/vid0468.mp4,False,normal,-1,unspecified,test
+vid0469.mp4,videos/vid0469.mp4,True,dynamic dumping,3,unspecified,test
+vid0470.mp4,videos/vid0470.mp4,False,normal,-1,unspecified,train
+vid0472.mp4,videos/vid0472.mp4,False,normal,-1,unspecified,train
+vid0473.mp4,videos/vid0473.mp4,True,static dumping,6,unspecified,train
+vid0474.mp4,videos/vid0474.mp4,False,normal,-1,unspecified,train
+vid0475.mp4,videos/vid0475.mp4,True,static dumping,15,unspecified,train
+vid0477.mp4,videos/vid0477.mp4,True,static dumping,13,unspecified,train
+vid0478.mp4,videos/vid0478.mp4,False,normal,-1,unspecified,val
+vid0480.mp4,videos/vid0480.mp4,True,static dumping,47,unspecified,train
+vid0481.mp4,videos/vid0481.mp4,True,dynamic dumping,17,unspecified,train
+vid0483.mp4,videos/vid0483.mp4,True,static dumping,23,unspecified,val
+vid0484.mp4,videos/vid0484.mp4,True,dynamic dumping,6,unspecified,train
+vid0486.mp4,videos/vid0486.mp4,True,dynamic dumping,13,unspecified,train
+vid0489.mp4,videos/vid0489.mp4,False,normal,-1,unspecified,val
+vid0490.mp4,videos/vid0490.mp4,False,normal,-1,unspecified,train
+vid0491.mp4,videos/vid0491.mp4,False,normal,-1,unspecified,train
+vid0492.mp4,videos/vid0492.mp4,True,dynamic dumping,3,unspecified,train
+vid0493.mp4,videos/vid0493.mp4,True,static dumping,5,unspecified,train
+vid0494.mp4,videos/vid0494.mp4,True,static dumping,15,unspecified,train
+vid0495.mp4,videos/vid0495.mp4,True,dynamic dumping,6,unspecified,val
+vid0496.mp4,videos/vid0496.mp4,False,normal,-1,unspecified,val
+vid0497.mp4,videos/vid0497.mp4,False,normal,-1,unspecified,train
+vid0498.mp4,videos/vid0498.mp4,False,normal,-1,unspecified,train
+vid0500.mp4,videos/vid0500.mp4,False,normal,-1,unspecified,test
