@@ -23,6 +23,16 @@ datasets/raw/*
 !datasets/raw/.gitkeep
 datasets/processed/*
 !datasets/processed/.gitkeep
+datasets/annotations/*
+!datasets/annotations/.gitkeep
+experiments/*
+!experiments/.gitkeep
+outputs/videos/*
+!outputs/videos/.gitkeep
+outputs/tracking/*
+!outputs/tracking/.gitkeep
+outputs/reports/*
+!outputs/reports/.gitkeep
 
 # OS / IDE clutter
 .DS_Store
