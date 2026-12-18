@@ -33,6 +33,8 @@ outputs/tracking/*
 !outputs/tracking/.gitkeep
 outputs/reports/*
 !outputs/reports/.gitkeep
+outputs/best_shots/*
+!outputs/best_shots/.gitkeep
 
 # OS / IDE clutter
 .DS_Store
